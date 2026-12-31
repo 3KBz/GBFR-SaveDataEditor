@@ -1,0 +1,634 @@
+{
+  "version": "2.1.1",
+  "steamBuild": 26700131,
+  "sources": {
+    "gameTableSHA256": {
+      "limit_bonus_meditation.tbl": "b5c94356ec3049221d4fae79064eaddfe33cd52eb3d796608b26f43dbbe4cb30",
+      "limit_bonus_meditation_category.tbl": "55d907cdccd27c678459f06b2da28c388fa5819909174f27dd8b7715eae4873f",
+      "limit_bonus_meditation_weight.tbl": "86559eab7d3351538b158855299ddd27c0c33d32e9ac5898a628948868098630",
+      "limit_bonus_param.tbl": "8cc1edd2ba96382412d71e7bac3b4e344a7ad56dd7a104175fb4db345b04792c"
+    },
+    "labels": "system/table/text/{zh,en}/text_limit_bonus.msg",
+    "schema": "https://github.com/Nenkai/GBFRDataTools/tree/master/GBFRDataTools.Database/Headers",
+    "poolAndWeights": "https://nenkai.github.io/relink-modding/resources/re/mechanics/overmasteries/",
+    "unlockLevels": "https://gamefaqs.gamespot.com/ps5/308486-granblue-fantasy-relink/faqs/82470/masteries",
+    "starFlags": "https://github.com/BitterG/GBFR-PE-Patch-Tool/blob/master/overlimit.go"
+  },
+  "slots": 4,
+  "uniqueBy": "id",
+  "flagsByStar": {
+    "3": 4,
+    "4": 8,
+    "5": 16,
+    "6": 32,
+    "7": 64,
+    "8": 128,
+    "9": 256,
+    "10": 512
+  },
+  "tiers": [
+    {
+      "level": 1,
+      "minCharacterLevel": 80,
+      "msp": 700,
+      "ids": [
+        3297926103,
+        1386350517,
+        1170626407,
+        1823706867,
+        2593636425,
+        1312973931,
+        1756598296,
+        1136089117,
+        2622837811,
+        1246497085,
+        1418892681,
+        3412311637,
+        3703407651,
+        1507647976,
+        4060330773,
+        1471923320,
+        1515319499,
+        2623763919,
+        4026853874,
+        3300421335,
+        3467697106,
+        2740214945,
+        1509668824
+      ],
+      "weightPer10000": {
+        "3": 3500,
+        "4": 2600,
+        "5": 1700,
+        "6": 1100,
+        "7": 500,
+        "8": 300,
+        "9": 200,
+        "10": 100
+      }
+    },
+    {
+      "level": 2,
+      "minCharacterLevel": 90,
+      "msp": 1000,
+      "ids": [
+        3297926103,
+        1386350517,
+        1170626407,
+        1823706867,
+        2593636425,
+        1312973931,
+        1756598296,
+        1136089117,
+        2622837811,
+        1246497085,
+        1418892681
+      ],
+      "weightPer10000": {
+        "3": 300,
+        "4": 500,
+        "5": 1100,
+        "6": 3500,
+        "7": 2600,
+        "8": 1700,
+        "9": 200,
+        "10": 100
+      }
+    },
+    {
+      "level": 3,
+      "minCharacterLevel": 100,
+      "msp": 2000,
+      "ids": [
+        3297926103,
+        1386350517,
+        1170626407,
+        1823706867,
+        2593636425,
+        1312973931,
+        1756598296,
+        1136089117,
+        2622837811,
+        1246497085,
+        1418892681
+      ],
+      "weightPer10000": {
+        "3": 500,
+        "4": 500,
+        "5": 700,
+        "6": 1000,
+        "7": 1500,
+        "8": 1800,
+        "9": 2200,
+        "10": 1800
+      }
+    }
+  ],
+  "effects": [
+    {
+      "id": 3297926103,
+      "key": "MED_EFF_ATK01",
+      "name": "攻击力",
+      "en": "Attack Power Up",
+      "unit": "",
+      "displayMultiplier": 1,
+      "valuesByStar": {
+        "3": 200,
+        "4": 300,
+        "5": 400,
+        "6": 500,
+        "7": 600,
+        "8": 700,
+        "9": 800,
+        "10": 1000
+      },
+      "tiers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": 1386350517,
+      "key": "MED_EFF_HP01",
+      "name": "HP",
+      "en": "Health Up",
+      "unit": "",
+      "displayMultiplier": 1,
+      "valuesByStar": {
+        "3": 400,
+        "4": 500,
+        "5": 600,
+        "6": 800,
+        "7": 1000,
+        "8": 1200,
+        "9": 1600,
+        "10": 2000
+      },
+      "tiers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": 1170626407,
+      "key": "MED_EFF_CRITICAL01",
+      "name": "暴击率",
+      "en": "Critical Hit Rate Up",
+      "unit": "%",
+      "displayMultiplier": 1,
+      "valuesByStar": {
+        "3": 2,
+        "4": 4,
+        "5": 6,
+        "6": 8,
+        "7": 10,
+        "8": 12,
+        "9": 16,
+        "10": 20
+      },
+      "tiers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": 1823706867,
+      "key": "MED_EFF_BREAK01",
+      "name": "昏厥值",
+      "en": "Stun Power Up",
+      "unit": "",
+      "displayMultiplier": 10,
+      "valuesByStar": {
+        "3": 2,
+        "4": 4,
+        "5": 6,
+        "6": 8,
+        "7": 10,
+        "8": 12,
+        "9": 16,
+        "10": 20
+      },
+      "tiers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": 2593636425,
+      "key": "MED_EFF_ABILITY_DAMAGE01",
+      "name": "能力攻击力",
+      "en": "Skill Attack Up",
+      "unit": "%",
+      "displayMultiplier": 1,
+      "valuesByStar": {
+        "3": 2,
+        "4": 4,
+        "5": 6,
+        "6": 8,
+        "7": 10,
+        "8": 12,
+        "9": 16,
+        "10": 20
+      },
+      "tiers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": 1312973931,
+      "key": "MED_EFF_ARTS_DAMAGE01",
+      "name": "奥义攻击力",
+      "en": "Skybound Art Attack Up",
+      "unit": "%",
+      "displayMultiplier": 1,
+      "valuesByStar": {
+        "3": 2,
+        "4": 4,
+        "5": 6,
+        "6": 8,
+        "7": 10,
+        "8": 12,
+        "9": 16,
+        "10": 20
+      },
+      "tiers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": 1756598296,
+      "key": "MED_EFF_BURST_DAMAGE01",
+      "name": "奥义连锁攻击力",
+      "en": "Chain Burst Attack Up",
+      "unit": "%",
+      "displayMultiplier": 1,
+      "valuesByStar": {
+        "3": 2,
+        "4": 4,
+        "5": 6,
+        "6": 8,
+        "7": 10,
+        "8": 12,
+        "9": 16,
+        "10": 20
+      },
+      "tiers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": 1136089117,
+      "key": "MED_EFF_ATTACK_LIMIT01",
+      "name": "普通攻击伤害上限",
+      "en": "Normal Attack Damage Cap Up",
+      "unit": "%",
+      "displayMultiplier": 1,
+      "valuesByStar": {
+        "3": 2,
+        "4": 4,
+        "5": 6,
+        "6": 8,
+        "7": 10,
+        "8": 12,
+        "9": 16,
+        "10": 20
+      },
+      "tiers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": 2622837811,
+      "key": "MED_EFF_ABILITY_LIMIT01",
+      "name": "能力伤害上限",
+      "en": "Skill Damage Cap Up",
+      "unit": "%",
+      "displayMultiplier": 1,
+      "valuesByStar": {
+        "3": 2,
+        "4": 4,
+        "5": 6,
+        "6": 8,
+        "7": 10,
+        "8": 12,
+        "9": 16,
+        "10": 20
+      },
+      "tiers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": 1246497085,
+      "key": "MED_EFF_ARTS_LIMIT01",
+      "name": "奥义伤害上限",
+      "en": "Skybound Art Damage Cap Up",
+      "unit": "%",
+      "displayMultiplier": 1,
+      "valuesByStar": {
+        "3": 2,
+        "4": 4,
+        "5": 6,
+        "6": 8,
+        "7": 10,
+        "8": 12,
+        "9": 16,
+        "10": 20
+      },
+      "tiers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": 1418892681,
+      "key": "MED_EFF_RECOVERY_LIMIT01",
+      "name": "能力的HP回复上限",
+      "en": "Skill Healing Cap Up",
+      "unit": "%",
+      "displayMultiplier": 1,
+      "valuesByStar": {
+        "3": 2,
+        "4": 4,
+        "5": 6,
+        "6": 8,
+        "7": 10,
+        "8": 12,
+        "9": 16,
+        "10": 20
+      },
+      "tiers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "id": 3412311637,
+      "key": "MED_EFF_ATK01_02",
+      "name": "攻击力",
+      "en": "Attack Power Up",
+      "unit": "",
+      "displayMultiplier": 1,
+      "valuesByStar": {
+        "3": 200,
+        "4": 300,
+        "5": 400,
+        "6": 500,
+        "7": 600,
+        "8": 700,
+        "9": 800,
+        "10": 1000
+      },
+      "tiers": [
+        1
+      ]
+    },
+    {
+      "id": 3703407651,
+      "key": "MED_EFF_ATK01_03",
+      "name": "攻击力",
+      "en": "Attack Power Up",
+      "unit": "",
+      "displayMultiplier": 1,
+      "valuesByStar": {
+        "3": 200,
+        "4": 300,
+        "5": 400,
+        "6": 500,
+        "7": 600,
+        "8": 700,
+        "9": 800,
+        "10": 1000
+      },
+      "tiers": [
+        1
+      ]
+    },
+    {
+      "id": 1507647976,
+      "key": "MED_EFF_ATK01_04",
+      "name": "攻击力",
+      "en": "Attack Power Up",
+      "unit": "",
+      "displayMultiplier": 1,
+      "valuesByStar": {
+        "3": 200,
+        "4": 300,
+        "5": 400,
+        "6": 500,
+        "7": 600,
+        "8": 700,
+        "9": 800,
+        "10": 1000
+      },
+      "tiers": [
+        1
+      ]
+    },
+    {
+      "id": 4060330773,
+      "key": "MED_EFF_ATK01_05",
+      "name": "攻击力",
+      "en": "Attack Power Up",
+      "unit": "",
+      "displayMultiplier": 1,
+      "valuesByStar": {
+        "3": 200,
+        "4": 300,
+        "5": 400,
+        "6": 500,
+        "7": 600,
+        "8": 700,
+        "9": 800,
+        "10": 1000
+      },
+      "tiers": [
+        1
+      ]
+    },
+    {
+      "id": 1471923320,
+      "key": "MED_EFF_HP01_02",
+      "name": "HP",
+      "en": "Health Up",
+      "unit": "",
+      "displayMultiplier": 1,
+      "valuesByStar": {
+        "3": 400,
+        "4": 500,
+        "5": 600,
+        "6": 800,
+        "7": 1000,
+        "8": 1200,
+        "9": 1600,
+        "10": 2000
+      },
+      "tiers": [
+        1
+      ]
+    },
+    {
+      "id": 1515319499,
+      "key": "MED_EFF_HP01_03",
+      "name": "HP",
+      "en": "Health Up",
+      "unit": "",
+      "displayMultiplier": 1,
+      "valuesByStar": {
+        "3": 400,
+        "4": 500,
+        "5": 600,
+        "6": 800,
+        "7": 1000,
+        "8": 1200,
+        "9": 1600,
+        "10": 2000
+      },
+      "tiers": [
+        1
+      ]
+    },
+    {
+      "id": 2623763919,
+      "key": "MED_EFF_HP01_04",
+      "name": "HP",
+      "en": "Health Up",
+      "unit": "",
+      "displayMultiplier": 1,
+      "valuesByStar": {
+        "3": 400,
+        "4": 500,
+        "5": 600,
+        "6": 800,
+        "7": 1000,
+        "8": 1200,
+        "9": 1600,
+        "10": 2000
+      },
+      "tiers": [
+        1
+      ]
+    },
+    {
+      "id": 4026853874,
+      "key": "MED_EFF_HP01_05",
+      "name": "HP",
+      "en": "Health Up",
+      "unit": "",
+      "displayMultiplier": 1,
+      "valuesByStar": {
+        "3": 400,
+        "4": 500,
+        "5": 600,
+        "6": 800,
+        "7": 1000,
+        "8": 1200,
+        "9": 1600,
+        "10": 2000
+      },
+      "tiers": [
+        1
+      ]
+    },
+    {
+      "id": 3300421335,
+      "key": "MED_EFF_CRITICAL01_02",
+      "name": "暴击率",
+      "en": "Critical Hit Rate Up",
+      "unit": "%",
+      "displayMultiplier": 1,
+      "valuesByStar": {
+        "3": 2,
+        "4": 4,
+        "5": 6,
+        "6": 8,
+        "7": 10,
+        "8": 12,
+        "9": 16,
+        "10": 20
+      },
+      "tiers": [
+        1
+      ]
+    },
+    {
+      "id": 3467697106,
+      "key": "MED_EFF_CRITICAL01_03",
+      "name": "暴击率",
+      "en": "Critical Hit Rate Up",
+      "unit": "%",
+      "displayMultiplier": 1,
+      "valuesByStar": {
+        "3": 2,
+        "4": 4,
+        "5": 6,
+        "6": 8,
+        "7": 10,
+        "8": 12,
+        "9": 16,
+        "10": 20
+      },
+      "tiers": [
+        1
+      ]
+    },
+    {
+      "id": 2740214945,
+      "key": "MED_EFF_BREAK01_02",
+      "name": "昏厥值",
+      "en": "Stun Power Up",
+      "unit": "",
+      "displayMultiplier": 10,
+      "valuesByStar": {
+        "3": 2,
+        "4": 4,
+        "5": 6,
+        "6": 8,
+        "7": 10,
+        "8": 12,
+        "9": 16,
+        "10": 20
+      },
+      "tiers": [
+        1
+      ]
+    },
+    {
+      "id": 1509668824,
+      "key": "MED_EFF_BREAK01_03",
+      "name": "昏厥值",
+      "en": "Stun Power Up",
+      "unit": "",
+      "displayMultiplier": 10,
+      "valuesByStar": {
+        "3": 2,
+        "4": 4,
+        "5": 6,
+        "6": 8,
+        "7": 10,
+        "8": 12,
+        "9": 16,
+        "10": 20
+      },
+      "tiers": [
+        1
+      ]
+    }
+  ]
+}

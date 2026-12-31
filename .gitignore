@@ -1,0 +1,12 @@
+backups/
+exports/
+research/
+*.log
+__pycache__/
+*.pyc
+*.dat
+*.vdat
+*.exe
+game-path.txt
+*-portable.zip
+

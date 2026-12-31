@@ -1,0 +1,176 @@
+{
+ "707178930": {
+  "code": "PL0000",
+  "index": 0,
+  "name": "古兰",
+  "minLevel": 80
+ },
+ "2762783350": {
+  "code": "PL0100",
+  "index": 1,
+  "name": "姬塔",
+  "minLevel": 80
+ },
+ "417528313": {
+  "code": "PL0200",
+  "index": 2,
+  "name": "卡塔莉娜",
+  "minLevel": 80
+ },
+ "127791308": {
+  "code": "PL0300",
+  "index": 3,
+  "name": "拉卡姆",
+  "minLevel": 80
+ },
+ "1292525763": {
+  "code": "PL0400",
+  "index": 4,
+  "name": "伊欧",
+  "minLevel": 80
+ },
+ "3715765534": {
+  "code": "PL0500",
+  "index": 5,
+  "name": "欧根",
+  "minLevel": 80
+ },
+ "3361825412": {
+  "code": "PL0600",
+  "index": 6,
+  "name": "萝赛塔",
+  "minLevel": 80
+ },
+ "3288323096": {
+  "code": "PL0700",
+  "index": 7,
+  "name": "菲莉",
+  "minLevel": 80
+ },
+ "585381861": {
+  "code": "PL0800",
+  "index": 8,
+  "name": "兰斯洛特",
+  "minLevel": 80
+ },
+ "784241109": {
+  "code": "PL0900",
+  "index": 9,
+  "name": "巴恩",
+  "minLevel": 80
+ },
+ "3186585985": {
+  "code": "PL1000",
+  "index": 10,
+  "name": "珀西瓦尔",
+  "minLevel": 80
+ },
+ "1652280077": {
+  "code": "PL1100",
+  "index": 11,
+  "name": "齐格飞",
+  "minLevel": 80
+ },
+ "4248560482": {
+  "code": "PL1200",
+  "index": 12,
+  "name": "夏洛特",
+  "minLevel": 80
+ },
+ "4234993531": {
+  "code": "PL1300",
+  "index": 13,
+  "name": "尤达拉哈",
+  "minLevel": 80
+ },
+ "3875879193": {
+  "code": "PL1400",
+  "index": 14,
+  "name": "娜露梅",
+  "minLevel": 80
+ },
+ "2542684952": {
+  "code": "PL1500",
+  "index": 15,
+  "name": "冈达葛萨",
+  "minLevel": 80
+ },
+ "220312624": {
+  "code": "PL1600",
+  "index": 16,
+  "name": "塞达",
+  "minLevel": 80
+ },
+ "4041963503": {
+  "code": "PL1700",
+  "index": 17,
+  "name": "巴萨拉卡",
+  "minLevel": 80
+ },
+ "2858817418": {
+  "code": "PL1800",
+  "index": 18,
+  "name": "卡莉奥丝特罗",
+  "minLevel": 80
+ },
+ "2745420591": {
+  "code": "PL1900",
+  "index": 19,
+  "name": "伊德",
+  "minLevel": 80
+ },
+ "1905138196": {
+  "code": "PL2100",
+  "index": 21,
+  "name": "圣德芬",
+  "minLevel": 80
+ },
+ "694448574": {
+  "code": "PL2200",
+  "index": 22,
+  "name": "希耶提",
+  "minLevel": 80
+ },
+ "3134287419": {
+  "code": "PL2300",
+  "index": 23,
+  "name": "索恩",
+  "minLevel": 80
+ },
+ "464748272": {
+  "code": "PL2400",
+  "index": 24,
+  "name": "伽兰查",
+  "minLevel": 80
+ },
+ "634679115": {
+  "code": "PL2500",
+  "index": 25,
+  "name": "玛琪拉菲菈",
+  "minLevel": 80
+ },
+ "2592797333": {
+  "code": "PL2600",
+  "index": 26,
+  "name": "贝阿朵丽丝",
+  "minLevel": 80
+ },
+ "2601897905": {
+  "code": "PL2700",
+  "index": 27,
+  "name": "尤斯提斯",
+  "minLevel": 80
+ },
+ "1684812136": {
+  "code": "PL2800",
+  "index": 28,
+  "name": "芙劳",
+  "minLevel": 80
+ },
+ "1960660089": {
+  "code": "PL2900",
+  "index": 29,
+  "name": "菲迪埃尔",
+  "minLevel": 80
+ }
+}
